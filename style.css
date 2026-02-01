@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #222, #000);
+  color: #eee;
+}
+
+/* HERO */
+.hero {
+  max-width: 1100px;
+  margin: 70px auto;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text {
+  width: 60%;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #ff3c00;
+}
+
+.hero h3 {
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.hero-img {
+  width: 220px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 40px rgba(255, 60, 0, 0.6);
+}
+
+/* WORKS */
+.works {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+}
+
+.works h2 {
+  color: #ff3c00;
+  margin-top: 30px;
+}
+
+.works ul {
+  padding-left: 20px;
+}
+
+.works a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.works a:hover {
+  color: #ff3c00;
+}
+
+/* SOCIALS */
+.socials {
+  text-align: center;
+  margin: 60px 0;
+}
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 22px;
+  border-radius: 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.youtube { background: #ff0000; }
+.facebook { background: #1877f2; }
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .hero-img {
+    margin-top: 25px;
+  }
+}
